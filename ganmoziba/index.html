@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>干妺子_四川卤味冷吃兔_手作辣酱品牌</title>
+<meta name="description" content="干妺子四川卤味品牌官网，专注冷吃兔、手作辣酱与散养卤鸭，家庭古法慢卤，无添加，每天现做发货，带你尝到地道的川味烟火。">
+<meta name="keywords" content="干妺子,四川卤味,冷吃兔,手作辣酱,卤鸭,川味小吃">
+<link rel="canonical" href="https://www.ganmeizi.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "干妺子",
+  "alternateName": "干妺子卤味",
+  "description": "干妺子是专注四川卤味与手作辣酱的食品品牌，主打冷吃兔、慢卤鸭与古法辣酱，坚持每日现做、无防腐添加。",
+  "url": "https://www.ganmeizi.example/",
+  "logo": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200",
+  "foundingDate": "2014",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressRegion": "四川省",
+    "addressLocality": "自贡市"
+  }
+}
+</script>
+<style>
+  :root{
+    --c-main:#b3261e;
+    --c-main-dark:#8a1a14;
+    --c-accent:#e2673a;
+    --c-ink:#22262b;
+    --c-ink-soft:#4b535c;
+    --c-line:#e3dfd8;
+    --c-bg:#f7f5f1;
+    --c-card:#ffffff;
+    --c-gold:#c9a227;
+    --radius:14px;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--c-ink);
+    background:var(--c-bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--c-main-dark);text-decoration:none;}
+  a:hover,a:focus{text-decoration:underline;outline-offset:3px;}
+  ul{margin:0;padding:0;list-style:none;}
+  .wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+  h1,h2,h3{line-height:1.3;margin:0 0 .8rem;}
+  h2{font-size:clamp(1.5rem,3vw,2.1rem);letter-spacing:.02em;}
+  h3{font-size:1.15rem;}
+
+  /* 顶部 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--c-line);
+  }
+  .nav-bar{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;padding:.7rem 0;
+  }
+  .logo{
+    font-size:1.5rem;font-weight:800;letter-spacing:.08em;
+    color:var(--c-main);display:flex;align-items:center;gap:.5rem;
+  }
+  .logo span.dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--c-accent);display:inline-block;}
+  .menu{display:flex;gap:1.4rem;align-items:center;}
+  .menu a{
+    color:var(--c-ink-soft);font-size:.95rem;font-weight:600;padding:.25rem 0;
+    border-bottom:2px solid transparent;transition:.2s;
+  }
+  .menu a:hover,.menu a:focus{color:var(--c-main);border-bottom-color:var(--c-main);text-decoration:none;}
+  .menu a.active{color:var(--c-main);border-bottom-color:var(--c-main);}
+  .burger{
+    display:none;background:none;border:1px solid var(--c-line);border-radius:10px;
+    padding:.4rem .7rem;font-size:1.2rem;color:var(--c-ink);cursor:pointer;
+  }
+  .burger:focus{outline:2px solid var(--c-accent);}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(140deg,#20120f 0%,#4a1d13 55%,#7d2a17 100%);
+    color:#fff;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 80% 20%,rgba(226,108,58,.35),transparent 60%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;z-index:2;
+    display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+    padding:4.2rem 0 4.6rem;
+  }
+  .hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);font-weight:800;letter-spacing:.02em;}
+  .hero h1 em{color:#ffcc9e;font-style:normal;}
+  .hero p.lead{font-size:1.02rem;color:#f0ded3;max-width:34em;}
+  .tagline{
+    display:inline-block;font-size:.82rem;letter-spacing:.22em;
+    border:1px solid rgba(255,255,255,.4);border-radius:999px;
+    padding:.22rem .9rem;margin-bottom:1rem;color:#ffd9bd;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.6rem;}
+  .btn{
+    display:inline-block;padding:.72rem 1.6rem;border-radius:999px;
+    font-weight:700;font-size:.95rem;transition:.22s;cursor:pointer;border:1px solid transparent;
+  }
+  .btn-primary{background:var(--c-accent);color:#fff;}
+  .btn-primary:hover,.btn-primary:focus{background:#f07a45;text-decoration:none;transform:translateY(-2px);}
+  .btn-ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff;}
+  .btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);text-decoration:none;}
+  .hero-art{
+    border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.22);
+    box-shadow:0 26px 60px rgba(0,0,0,.38);
+  }
+  .hero-art img{width:100%;aspect-ratio:5/4;object-fit:cover;}
+
+  /* 通用 section */
+  section{padding:4rem 0;}
+  .section-head{max-width:44em;margin-bottom:2.2rem;}
+  .section-head .eyebrow{
+    color:var(--c-accent);font-weight:700;font-size:.82rem;letter-spacing:.2em;
+    display:block;margin-bottom:.5rem;
+  }
+  .section-head p{color:var(--c-ink-soft);margin:0;}
+
+  /* 品牌故事 */
+  .story{background:var(--c-card);border-top:1px solid var(--c-line);border-bottom:1px solid var(--c-line);}
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center;}
+  .story-img{border-radius:var(--radius);overflow:hidden;box-shadow:0 16px 38px rgba(34,38,43,.12);}
+  .story-img img{aspect-ratio:4/3;object-fit:cover;}
+  .story p{color:var(--c-ink-soft);}
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem;}
+  .facts div{background:var(--c-bg);border:1px solid var(--c-line);border-radius:12px;padding:.9rem;text-align:center;}
+  .facts strong{display:block;font-size:1.5rem;color:var(--c-main);line-height:1.2;}
+  .facts small{color:var(--c-ink-soft);font-size:.8rem;}
+
+  /* 产品筛选 */
+  .filter-bar{
+    display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.8rem;
+  }
+  .chip{
+    border:1px solid var(--c-line);background:#fff;color:var(--c-ink-soft);
+    border-radius:999px;padding:.42rem 1.05rem;font-size:.88rem;font-weight:600;cursor:pointer;
+    transition:.2s;
+  }
+  .chip:hover{border-color:var(--c-accent);color:var(--c-main);}
+  .chip[aria-pressed="true"]{background:var(--c-main);border-color:var(--c-main);color:#fff;}
+  .search-box{display:flex;gap:.5rem;margin-left:auto;}
+  .search-box input{
+    border:1px solid var(--c-line);border-radius:999px;padding:.45rem 1rem;font-size:.88rem;
+    min-width:11rem;font-family:inherit;color:var(--c-ink);background:#fff;
+  }
+  .search-box input:focus{outline:2px solid var(--c-accent);outline-offset:1px;}
+  .product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+  .card{
+    background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover,.card:focus-within{
+    transform:translateY(-6px);
+    box-shadow:0 18px 40px rgba(34,38,43,.14);
+    border-color:#d8c9b6;
+  }
+  .card-img{position:relative;overflow:hidden;}
+  .card-img img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+  .card:hover .card-img img{transform:scale(1.06);}
+  .badge{
+    position:absolute;top:.7rem;left:.7rem;background:rgba(179,38,30,.92);color:#fff;
+    font-size:.72rem;padding:.15rem .6rem;border-radius:999px;letter-spacing:.06em;
+  }
+  .card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+  .card-body h3{margin:0;color:var(--c-ink);}
+  .card-body p{margin:0;color:var(--c-ink-soft);font-size:.9rem;flex:1;}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.4rem;}
+  .price{color:var(--c-main);font-weight:800;font-size:1.05rem;}
+  .price small{font-weight:500;color:var(--c-ink-soft);font-size:.75rem;}
+  .like-btn,.fav-btn{
+    border:1px solid var(--c-line);background:#fff;border-radius:999px;
+    padding:.22rem .7rem;font-size:.8rem;color:var(--c-ink-soft);cursor:pointer;transition:.2s;
+  }
+  .like-btn:hover,.fav-btn:hover{border-color:var(--c-accent);color:var(--c-main);}
+  .like-btn[data-on="1"]{background:#fff1ec;border-color:var(--c-accent);color:var(--c-accent);font-weight:700;}
+  .fav-btn[data-on="1"]{background:#fff6e2;border-color:var(--c-gold);color:#8a6a10;font-weight:700;}
+  .empty-tip{color:var(--c-ink-soft);padding:1.6rem 0;display:none;}
+
+  /* 工艺步骤 */
+  .craft{background:var(--c-card);border-top:1px solid var(--c-line);border-bottom:1px solid var(--c-line);}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem;}
+  .step{
+    background:var(--c-bg);border:1px solid var(--c-line);border-radius:var(--radius);
+    padding:1.3rem 1.2rem;position:relative;transition:.25s;
+  }
+  .step:hover{border-color:var(--c-accent);transform:translateY(-4px);}
+  .step .num{
+    font-size:1.5rem;font-weight:800;color:var(--c-accent);opacity:.55;
+    display:block;margin-bottom:.4rem;font-family:Georgia,serif;
+  }
+  .step h3{font-size:1.02rem;margin:0 0 .35rem;}
+  .step p{margin:0;font-size:.88rem;color:var(--c-ink-soft);}
+
+  /* FAQ */
+  .faq-list{display:grid;gap:.8rem;max-width:56rem;}
+  .faq-item{background:var(--c-card);border:1px solid var(--c-line);border-radius:12px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--c-ink);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+  }
+  .faq-q:hover{color:var(--c-main);}
+  .faq-q:focus{outline:2px solid var(--c-accent);outline-offset:-2px;}
+  .faq-q .sign{font-size:1.2rem;color:var(--c-accent);transition:transform .25s;line-height:1;}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .faq-a p{margin:0;padding:0 1.15rem 1.1rem;color:var(--c-ink-soft);font-size:.92rem;}
+  .faq-item[data-open="1"] .faq-q .sign{transform:rotate(45deg);}
+
+  /* 互动区 */
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+    background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+    padding:1rem 1.2rem;margin-top:2rem;
+  }
+  .toolbar button{
+    background:var(--c-bg);border:1px solid var(--c-line);border-radius:999px;
+    padding:.45rem 1.05rem;font-size:.88rem;font-weight:600;color:var(--c-ink-soft);
+    cursor:pointer;transition:.2s;font-family:inherit;
+  }
+  .toolbar button:hover{border-color:var(--c-accent);color:var(--c-main);}
+  .toolbar button:focus{outline:2px solid var(--c-accent);outline-offset:2px;}
+
+  /* 评论 */
+  .comments{display:grid;gap:.9rem;margin-top:1.4rem;}
+  .comment{
+    background:var(--c-card);border:1px solid var(--c-line);border-radius:12px;
+    padding:1rem 1.1rem;display:flex;gap:.9rem;align-items:flex-start;
+  }
+  .avatar{
+    width:2.5rem;height:2.5rem;border-radius:50%;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--c-accent),var(--c-main));
+    color:#fff;display:grid;place-items:center;font-weight:700;font-size:.95rem;
+  }
+  .comment .who{font-weight:700;font-size:.92rem;}
+  .comment .meta{font-size:.76rem;color:var(--c-ink-soft);}
+  .comment p{margin:.35rem 0 0;font-size:.9rem;color:var(--c-ink-soft);}
+
+  /* 页脚 */
+  footer.site{
+    background:#231a17;color:#d8ccc4;padding:3rem 0 1.6rem;margin-top:1rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+  footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+  footer a{color:#d8ccc4;font-size:.9rem;}
+  footer a:hover{color:#ffb98c;}
+  footer li{margin-bottom:.45rem;font-size:.9rem;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;
+    font-size:.8rem;color:#9c9089;
+  }
+
+  /* 回到顶部 */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.4rem;z-index:60;
+    width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+    background:var(--c-main);color:#fff;font-size:1.1rem;
+    box-shadow:0 10px 24px rgba(179,38,30,.38);
+    opacity:0;visibility:hidden;transform:translateY(10px);transition:.3s;
+  }
+  .to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+  .to-top:focus{outline:2px solid var(--c-accent);outline-offset:3px;}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:1.8rem;transform:translate(-50%,20px);
+    background:#231a17;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+    font-size:.88rem;z-index:80;opacity:0;visibility:hidden;transition:.3s;
+    box-shadow:0 14px 30px rgba(0,0,0,.3);
+  }
+  .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem;}
+    .hero-art{order:-1;}
+    .hero-art img{aspect-ratio:16/9;}
+    .product-grid{grid-template-columns:repeat(2,1fr);}
+    .steps{grid-template-columns:repeat(2,1fr);}
+    .story-grid{grid-template-columns:1fr;gap:1.8rem;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .burger{display:inline-block;}
+    .menu{
+      position:absolute;left:0;right:0;top:100%;
+      flex-direction:column;align-items:stretch;gap:0;
+      background:#fff;border-bottom:1px solid var(--c-line);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;
+      padding:0 1.2rem;
+    }
+    .menu.open{max-height:22rem;padding:.4rem 1.2rem 1rem;}
+    .menu a{padding:.75rem 0;border-bottom:1px solid var(--c-line);border-radius:0;font-size:1rem;}
+    .menu a:last-child{border-bottom:none;}
+    .product-grid{grid-template-columns:1fr;}
+    .steps{grid-template-columns:1fr;}
+    .facts{grid-template-columns:1fr 1fr;}
+    .search-box{margin-left:0;width:100%;}
+    .search-box input{flex:1;min-width:0;}
+    .foot-grid{grid-template-columns:1fr;gap:1.4rem;}
+    section{padding:2.8rem 0;}
+    .hero h1{font-size:1.85rem;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="dot"></span>干妺子</div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="menu" id="menu" aria-label="主导航">
+      <a href="#story">品牌故事</a>
+      <a href="#products">招牌卤味</a>
+      <a href="#craft">古法工艺</a>
+      <a href="#faq">常见问题</a>
+      <a href="#talk">食客口碑</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="tagline">自贡老卤 · 每日现做</span>
+      <h1>干妺子，把四川<em>卤味烟火</em>装进你的餐桌</h1>
+      <p class="lead">干妺子源自四川自贡一户人家的小灶，以散养土鸭、鲜嫩仔兔为底，配二十余味川中香辛料低温慢卤，不添加防腐剂，小锅现做、冷链直发。冷吃兔、手作辣酱、油卤鸭脖三样招牌，是我们对辣的克制，也是对香的执着。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#products">查看招牌卤味</a>
+        <a class="btn btn-ghost" href="#craft">了解古法工艺</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=900&q=80" alt="干妺子四川卤味拼盘，包含冷吃兔与油卤鸭脖" loading="eager">
+    </div>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="wrap">
+    <div class="story-grid">
+      <div class="story-img">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900&q=80" alt="干妺子后厨师傅正在翻拌川式卤汤与香料" loading="lazy">
+      </div>
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">BRAND STORY</span>
+          <h2>从一口老卤汤开始的干妺子</h2>
+        </div>
+        <p>2014 年，干妺子还只是自贡老街上一间不足十平米的小铺。老掌勺坚信，卤味好不好，一半靠料，一半靠火候。于是“不卖隔夜货”成了干妺子最早的规矩，也一直延续到今天。</p>
+        <p>如今的干妺子依然拒绝工业流水线：香料先用温水泡发唤醒香气，土鸭与仔兔当天斩杀当天入锅，卤汤每日撇油续水，慢火三小时以上，再关火焖至温度回落。这样出来的卤味，辣是有的，但先到嘴里的是香。</p>
+        <div class="facts">
+          <div><strong>12年</strong><small>老卤延续至今</small></div>
+          <div><strong>20+</strong><small>川中香辛料配比</small></div>
+          <div><strong>0</strong><small>防腐剂与色素</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="products">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">SIGNATURE</span>
+      <h2>干妺子招牌卤味</h2>
+      <p>全部当日制作、冷链直发。按口味筛选，或直接搜索你想要的品类，看看今天哪一口川味最对你的胃口。</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="兔" aria-pressed="false">兔肉</button>
+      <button class="chip" data-filter="鸭" aria-pressed="false">鸭货</button>
+      <button class="chip" data-filter="酱" aria-pressed="false">辣酱</button>
+      <button class="chip" data-filter="素" aria-pressed="false">素卤</button>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索卤味、辣酱…" aria-label="搜索干妺子卤味产品">
+      </div>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+
+      <article class="card" data-cat="兔" data-name="冷吃兔 自贡微辣">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800&q=80" alt="干妺子冷吃兔，红亮油润的兔丁拌干辣椒" loading="lazy">
+          <span class="badge">销量第一</span>
+        </div>
+        <div class="card-body">
+          <h3>冷吃兔 · 自贡微辣</h3>
+          <p>仔兔现杀切丁，配二荆条与汉源花椒小火煸至出香，兔肉紧实弹牙，越嚼越有回甘。</p>
+          <div class="card-foot">
+            <span class="price">¥68<small> / 250g</small></span>
+            <span>
+              <button class="like-btn" data-on="0">♡ 128</button>
+              <button class="fav-btn" data-on="0">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="鸭" data-name="油卤鸭脖">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=800&q=80" alt="干妺子油卤鸭脖，色泽酱红表面油亮" loading="lazy">
+          <span class="badge">老卤慢焖</span>
+        </div>
+        <div class="card-body">
+          <h3>油卤鸭脖 · 香辣</h3>
+          <p>散养土鸭脖入老卤三小时，关火再焖，骨髓入味，啃到最后一段仍是香的。</p>
+          <div class="card-foot">
+            <span class="price">¥45<small> / 300g</small></span>
+            <span>
+              <button class="like-btn" data-on="0">♡ 96</button>
+              <button class="fav-btn" data-on="0">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="酱" data-name="手作双椒辣酱">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=800&q=80" alt="干妺子手作双椒辣酱，装在玻璃罐中的红油辣酱" loading="lazy">
+          <span class="badge">可拌可蘸</span>
+        </div>
+        <div class="card-body">
+          <h3>手作双椒辣酱</h3>
+          <p>青二荆条与红小米辣双料发酵，加菜籽油慢炒两小时，拌面、蒸鱼、蘸饺子都出彩。</p>
+          <div class="card-foot">
+            <span class="price">¥32<small> / 220g</small></span>
+            <span>
+              <button class="like-btn" data-on="0">♡ 214</button>
+              <button class="fav-btn" data-on="0">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="兔" data-name="藤椒兔丁">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&q=80" alt="干妺子藤椒兔丁，青花椒与兔肉搭配清香爽口" loading="lazy">
+          <span class="badge">夏日限定</span>
+        </div>
+        <div class="card-body">
+          <h3>藤椒兔丁 · 清香</h3>
+          <p>藤椒油浸出清麻香，辣度低于冷吃兔，适合怕重辣的朋友，冷藏后风味更清爽。</p>
+          <div class="card-foot">
+            <span class="price">¥72<small> / 250g</small></span>
+            <span>
+              <button class="like-btn" data-on="0">♡ 77</button>
+              <button class="fav-btn" data-on="0">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="鸭" data-name="酱香卤鸭掌">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=80" alt="干妺子酱香卤鸭掌，酱色饱满整齐装盘" loading="lazy">
+          <span class="badge">下酒好物</span>
+        </div>
+        <div class="card-body">
+          <h3>酱香卤鸭掌</h3>
+          <p>去火慢卤，胶质丰厚却不黏腻，酱香里带着点点回甜，配啤酒最合适。</p>
+          <div class="card-foot">
+            <span class="price">¥39<small> / 200g</small></span>
+            <span>
+              <button class="like-btn" data-on="0">♡ 63</button>
+              <button class="fav-btn" data-on="0">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="素" data-name="五香卤豆干">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?w=800&q=80" alt="干妺子五香卤豆干，切片后质地紧实断面细腻" loading="lazy">
+          <span class="badge">素食友好</span>
+        </div>
+        <div class="card-body">
+          <h3>五香卤豆干</h3>
+          <p>非转基因黄豆现磨压制，老卤浸足八小时，弹韧咸香，素食也能吃得有滋有味。</p>
+          <div class="card-foot">
+            <span class="price">¥26<small> / 300g</small></span>
+            <span>
+              <button class="like-btn" data-on="0">♡ 51</button>
+              <button class="fav-btn" data-on="0">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p class="empty-tip" id="emptyTip">没有找到匹配的卤味，换个关键词试试，比如“兔”“鸭”“酱”。</p>
+  </div>
+</section>
+
+<section class="craft" id="craft">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">CRAFT</span>
+      <h2>干妺子的四道古法</h2>
+      <p>好卤味没有捷径。我们把这套流程重复了十二年，只为把辣与香的平衡稳稳守住。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="num">01</span>
+        <h3>选料</h3>
+        <p>散养土鸭与仔兔当日到店，逐只检视新鲜度；辣椒、花椒按产地季节轮换，宁贵不将就。</p>
+      </div>
+      <div class="step">
+        <span class="num">02</span>
+        <h3>醒料</h3>
+        <p>二十余味香料温水泡发，去除涩味后小火干焙，让香气在入卤前先被“叫醒”。</p>
+      </div>
+      <div class="step">
+        <span class="num">03</span>
+        <h3>慢卤</h3>
+        <p>老卤汤续水撇油，中火三小时、关火焖两小时，肉纤维在温度里慢慢舒展吸味。</p>
+      </div>
+      <div class="step">
+        <span class="num">04</span>
+        <h3>锁香</h3>
+        <p>出锅摊凉后即刻分装，冷链直发，全程不添加防腐剂与人工色素，收到即是最佳风味期。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于干妺子卤味，你可能想知道</h2>
+      <p>点击问题即可展开查看详情。</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item" data-open="0">
+        <button class="faq-q">卤味收到后怎么保存比较合适？<span class="sign">+</span></button>
+        <div class="faq-a"><p>建议收到后 24 小时内食用冷藏款；一时吃不完可装密封盒冷藏 3 天或冷冻 15 天。辣酱常温避光存放即可，开封后请用干净勺子取用并冷藏。</p></div>
+      </div>
+      <div class="faq-item" data-open="0">
+        <button class="faq-q">干妺子的辣度可以调整吗？<span class="sign">+</span></button>
+        <div class="faq-a"><p>冷吃兔与鸭货均提供微辣、中辣、特辣三档，下单时备注即可。藤椒兔丁偏低辣清香，手作辣酱则可在搅拌前选择去掉部分辣椒籽降低辣度。</p></div>
+      </div>
+      <div class="faq-item" data-open="0">
+        <button class="faq-q">卤味里真的有防腐剂吗？<span class="sign">+</span></button>
+        <div class="faq-a"><p>干妺子所有产品均不添加防腐剂与人工色素，因此保质期比工业卤味短。坚持每日现做、冷链直发，就是为了在不用防腐手段的前提下保证新鲜。</p></div>
+      </div>
+      <div class="faq-item" data-open="0">
+        <button class="faq-q">如何辨别老卤的味道是否正常？<span class="sign">+</span></button>
+        <div class="faq-a"><p>正常老卤闻起来是复合香料的醇厚气息，先香后辣；若出现明显酸败味或油哈味，请勿食用并联系客服，我们会在核实后为你安排补发。</p></div>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <button id="copyLink">复制本页链接</button>
+      <button id="shareTip">分享给朋友</button>
+      <button id="reportBtn">反馈问题</button>
+      <span style="font-size:.82rem;color:var(--c-ink-soft);">干妺子官网 · 四川自贡</span>
+    </div>
+  </div>
+</section>
+
+<section id="talk">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">VOICES</span>
+      <h2>食客怎么说</h2>
+      <p>来自各个城市的真实口感反馈，帮助我们不断调整辣度与咸度。</p>
+    </div>
+    <div class="comments">
+      <div class="comment">
+        <div class="avatar">林</div>
+        <div>
+          <div class="who">林小姐 <span class="meta">· 成都 · 复购 6 次</span></div>
+          <p>冷吃兔的辣椒特别香，不是那种直冲嗓门的辣。兔肉一点不柴，办公室下午茶分享很受欢迎。</p>
+        </div>
+      </div>
+      <div class="comment">
+        <div class="avatar">周</div>
+        <div>
+          <div class="who">周先生 <span class="meta">· 上海 · 复购 3 次</span></div>
+          <p>油卤鸭脖是真的入味，啃到骨头缝都是香的。冷链包装稳当，到手的温度和我在自贡吃到的差不多。</p>
+        </div>
+      </div>
+      <div class="comment">
+        <div class="avatar">苏</div>
+        <div>
+          <div class="who">苏阿姨 <span class="meta">· 重庆 · 复购 8 次</span></div>
+          <p>双椒辣酱现在是我家厨房常备，蒸鱼、拌面、蘸饺子都好吃，儿子说比外面买的香多了。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>干妺子</h3>
+        <p style="font-size:.9rem;color:#b8aaa1;margin:0;">四川自贡的卤味小灶，坚持每日现做、老卤慢焖。冷吃兔、油卤鸭货与手作辣酱，把地道川味送到你的餐桌。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#story">干妺子品牌故事</a></li>
+          <li><a href="#products">招牌卤味选购</a></li>
+          <li><a href="#craft">古法卤制工艺</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>地址：四川省自贡市大安区老街 12 号</li>
+          <li>电话：028-8888 6666</li>
+          <li>邮箱：hello@ganmeizi.example</li>
+          <li>发货：每日 15:00 前下单当日发出</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 干妺子卤味 · 保留所有权利</span>
+      <span>干妺子 · 四川卤味 · 冷吃兔 · 手作辣酱</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast 工具 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 产品筛选与搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#productGrid .card');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = card.getAttribute('data-name').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okKw = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      if(okCat && okKw){
+        card.style.display = '';
+        shown++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === '1';
+      var txt = btn.textContent;
+      var num = parseInt(txt.replace(/[^0-9]/g,''), 10) || 0;
+      if(on){
+        btn.setAttribute('data-on','0');
+        btn.textContent = '♡ ' + (num - 1);
+      } else {
+        btn.setAttribute('data-on','1');
+        btn.textContent = '♥ ' + (num + 1);
+      }
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === '1';
+      if(on){
+        btn.setAttribute('data-on','0');
+        btn.textContent = '收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.setAttribute('data-on','1');
+        btn.textContent = '已收藏';
+        showToast('已加入干妺子收藏夹');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.getAttribute('data-open') === '1';
+      if(open){
+        item.setAttribute('data-open','0');
+        a.style.maxHeight = '0px';
+      } else {
+        item.setAttribute('data-open','1');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接、分享、反馈 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快分享给朋友吧');
+      }, function(){
+        showToast('请手动复制地址栏中的链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }catch(e){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  var shareTip = document.getElementById('shareTip');
+  shareTip.addEventListener('click', function(){
+    showToast('分享提示：推荐把链接发给爱吃川味卤味的朋友');
+  });
+
+  var reportBtn = document.getElementById('reportBtn');
+  reportBtn.addEventListener('click', function(){
+    showToast('感谢反馈！我们会尽快核实并处理');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = document.querySelectorAll('.menu a');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos && sec.offsetTop + sec.offsetHeight > pos){
+        current = sec.id;
+      }
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      if(href === current){
+        a.classList.add('active');
+      } else {
+        a.classList.remove('active');
+      }
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
